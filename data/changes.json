@@ -1,45 +1,10 @@
 {
- "added": [
-  {
-   "key": "Mugello|2027-04-23|2027-04-24|4G Moto",
-   "circuit": "Mugello",
-   "organizer": "4G Moto",
-   "start": "2027-04-23",
-   "end": "2027-04-24",
-   "price": 799.0,
-   "url": "https://www.4gmoto.com/fr/calendrier/1238-roulage-mugello-box-inclus-2-jours-avril-2027.html"
-  },
-  {
-   "key": "Mugello|2027-06-18|2027-06-19|4G Moto",
-   "circuit": "Mugello",
-   "organizer": "4G Moto",
-   "start": "2027-06-18",
-   "end": "2027-06-19",
-   "price": 799.0,
-   "url": "https://www.4gmoto.com/fr/calendrier/1244-roulage-mugello-box-inclus-2-jours-18-19-juin-2027.html"
-  },
-  {
-   "key": "Mugello|2027-07-16|2027-07-18|4G Moto",
-   "circuit": "Mugello",
-   "organizer": "4G Moto",
-   "start": "2027-07-16",
-   "end": "2027-07-18",
-   "price": 1199.0,
-   "url": "https://www.4gmoto.com/fr/calendrier/1246-roulage-mugello-box-inclus-3-jours-16-17-18-juillet-2027.html"
-  },
-  {
-   "key": "Mugello|2027-08-20|2027-08-22|4G Moto",
-   "circuit": "Mugello",
-   "organizer": "4G Moto",
-   "start": "2027-08-20",
-   "end": "2027-08-22",
-   "price": 1199.0,
-   "url": "https://www.4gmoto.com/fr/calendrier/1251-roulage-mugello-box-inclus-3-jours-aout-2027.html"
-  }
- ],
+ "added": [],
  "removed": [],
  "price": [],
  "sources": [],
- "date": "2026-12-16T08:57Z",
- "errors": []
+ "date": "2026-12-16T09:34Z",
+ "errors": [
+  "promoracing.it: nessun evento letto, tengo i dati precedenti"
+ ]
 }
