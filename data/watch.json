@@ -1,0 +1,34 @@
+{
+ "Rossocorsa (calendario PDF)": {
+  "url": "https://www.rossocorsaonline.com/prove",
+  "hash": "1e7a20e5c2e02122e130a3b2673bddac07a32d76"
+ },
+ "Bobo Racing (calendario)": {
+  "url": "https://www.bobosbk.it/calendario/",
+  "hash": "51dc127e4079482871fc206d75d3e732e5c041e0"
+ },
+ "Vallelunga ufficiale": {
+  "url": "https://motorsport.vallelunga.it/pl-moto-2/",
+  "hash": "ab3fae49a5225b5856cc78bd3fef5a9c958be1fc"
+ },
+ "Pistard (Vallelunga)": {
+  "url": "https://www.pistard-racing.it/",
+  "hash": "05f0f6efb0ca41f56bb6e11cef0054d0653e5ce3"
+ },
+ "4G Moto": {
+  "url": "https://www.4gmoto.com/fr/calendrier/",
+  "hash": "6901ba1c9b5d5c6bbbe2c8792ac31c565e6eae6c"
+ },
+ "Rehm Race Days": {
+  "url": "https://www.rehmracedays.com/en/rehm-race-calendar/",
+  "hash": "0a707187353c3ef5364a7ff06899803daad7390e"
+ },
+ "Calendrier-piste Mugello": {
+  "url": "https://www.calendrier-piste.fr/circuit/42-Mugello/roulages",
+  "hash": "3c3f8255f5c376c83514997dac789216ba171acf"
+ },
+ "Racing Freaks Mugello": {
+  "url": "https://www.racingfreaks.de/strecke/mugello",
+  "hash": "a77536bfdbc01d01cefdc103d6586211ec4adc7e"
+ }
+}
