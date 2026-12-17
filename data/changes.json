@@ -2,9 +2,12 @@
  "added": [],
  "removed": [],
  "price": [],
- "sources": [],
- "date": "2026-12-16T09:34Z",
- "errors": [
-  "promoracing.it: nessun evento letto, tengo i dati precedenti"
- ]
+ "sources": [
+  {
+   "name": "Rossocorsa (calendario PDF)",
+   "url": "https://www.rossocorsaonline.com/prove"
+  }
+ ],
+ "date": "2026-12-17T05:14Z",
+ "errors": []
 }
