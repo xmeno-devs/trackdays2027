@@ -2,16 +2,9 @@
  "added": [],
  "removed": [],
  "price": [],
- "sources": [
-  {
-   "name": "Pistard (Vallelunga)",
-   "url": "https://www.pistard-racing.it/"
-  },
-  {
-   "name": "Rehm Race Days",
-   "url": "https://www.rehmracedays.com/en/rehm-race-calendar/"
-  }
- ],
- "date": "2026-12-23T05:20Z",
- "errors": []
+ "sources": [],
+ "date": "2026-12-24T05:21Z",
+ "errors": [
+  "promoracing.it: nessun evento letto, tengo i dati precedenti"
+ ]
 }
