@@ -2,7 +2,16 @@
  "added": [],
  "removed": [],
  "price": [],
- "sources": [],
- "date": "2026-12-27T05:16Z",
+ "sources": [
+  {
+   "name": "Rehm Race Days",
+   "url": "https://www.rehmracedays.com/en/rehm-race-calendar/"
+  },
+  {
+   "name": "Racing Freaks Mugello",
+   "url": "https://www.racingfreaks.de/strecke/mugello"
+  }
+ ],
+ "date": "2026-12-28T05:35Z",
  "errors": []
 }
