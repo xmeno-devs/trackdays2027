@@ -2,12 +2,9 @@
  "added": [],
  "removed": [],
  "price": [],
- "sources": [
-  {
-   "name": "Racing Freaks Mugello",
-   "url": "https://www.racingfreaks.de/strecke/mugello"
-  }
- ],
- "date": "2026-12-29T06:06Z",
- "errors": []
+ "sources": [],
+ "date": "2026-12-30T05:24Z",
+ "errors": [
+  "promoracing.it: nessun evento letto, tengo i dati precedenti"
+ ]
 }
