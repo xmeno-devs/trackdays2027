@@ -2,7 +2,16 @@
  "added": [],
  "removed": [],
  "price": [],
- "sources": [],
- "date": "2026-12-31T05:25Z",
+ "sources": [
+  {
+   "name": "Bobo Racing (calendario)",
+   "url": "https://www.bobosbk.it/calendario/"
+  },
+  {
+   "name": "Pistard (Vallelunga)",
+   "url": "https://www.pistard-racing.it/"
+  }
+ ],
+ "date": "2027-01-01T05:26Z",
  "errors": []
 }
