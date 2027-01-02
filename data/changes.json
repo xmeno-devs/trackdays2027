@@ -4,14 +4,10 @@
  "price": [],
  "sources": [
   {
-   "name": "Bobo Racing (calendario)",
-   "url": "https://www.bobosbk.it/calendario/"
-  },
-  {
-   "name": "Pistard (Vallelunga)",
-   "url": "https://www.pistard-racing.it/"
+   "name": "Rehm Race Days",
+   "url": "https://www.rehmracedays.com/en/rehm-race-calendar/"
   }
  ],
- "date": "2027-01-01T05:26Z",
+ "date": "2027-01-02T05:14Z",
  "errors": []
 }
